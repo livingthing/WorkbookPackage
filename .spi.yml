@@ -1,0 +1,7 @@
+version: 1
+builder:
+  configs:
+    - documentation_targets: [WorkbookPackage]
+      platform: macos-14
+      scheme: WorkbookPackage
+      swift_version: '6.0'
