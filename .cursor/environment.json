@@ -1,0 +1,8 @@
+{
+  "name": "WorkbookPackage (Swift 6.0)",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "user": "ubuntu",
+  "install": "swift build --build-tests"
+}
